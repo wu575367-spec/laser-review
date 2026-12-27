@@ -1,0 +1,1745 @@
+{
+  "groups": [
+    {
+      "id": "fill-group-1",
+      "title": "激光基本原理",
+      "from": 1,
+      "to": 30,
+      "questions": [
+        {
+          "id": "fill-1",
+          "number": 1,
+          "prompt": "光子的能量公式是 \\(E=\\)____。",
+          "answerRaw": "\\(h\\nu=hc/\\lambda\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-2",
+          "number": 2,
+          "prompt": "光子的动量公式是 \\(p=\\)____。",
+          "answerRaw": "\\(h/\\lambda\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-3",
+          "number": 3,
+          "prompt": "光速、波长、频率的关系是 \\(c=\\)____。",
+          "answerRaw": "\\(\\lambda\\nu\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-4",
+          "number": 4,
+          "prompt": "自发辐射的光子在相位、方向、偏振上具有____性。",
+          "answerRaw": "随机（非相干）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-5",
+          "number": 5,
+          "prompt": "受激辐射产生的光子与入射光子具有相同的频率、____、方向和____。",
+          "answerRaw": "相位；偏振",
+          "blanks": 2
+        },
+        {
+          "id": "fill-6",
+          "number": 6,
+          "prompt": "光的三种基本过程是自发辐射、____和____。",
+          "answerRaw": "受激吸收；受激辐射",
+          "blanks": 2
+        },
+        {
+          "id": "fill-7",
+          "number": 7,
+          "prompt": "爱因斯坦受激辐射系数与受激吸收系数在非简并时满足 \\(B_{21}=\\)____。",
+          "answerRaw": "\\(B_{12}\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-8",
+          "number": 8,
+          "prompt": "实现光放大的必要条件是____。",
+          "answerRaw": "粒子数反转",
+          "blanks": 1
+        },
+        {
+          "id": "fill-9",
+          "number": 9,
+          "prompt": "热平衡时低能级粒子数____于高能级粒子数。",
+          "answerRaw": "多",
+          "blanks": 1
+        },
+        {
+          "id": "fill-10",
+          "number": 10,
+          "prompt": "二能级系统稳态下最多只能接近____，不能形成反转。",
+          "answerRaw": "\\(N_1=N_2\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-11",
+          "number": 11,
+          "prompt": "三能级系统的激光下能级通常是____，所以阈值较高。",
+          "answerRaw": "基态",
+          "blanks": 1
+        },
+        {
+          "id": "fill-12",
+          "number": 12,
+          "prompt": "四能级系统阈值低的原因是激光下能级____。",
+          "answerRaw": "快速排空（不是基态）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-13",
+          "number": 13,
+          "prompt": "典型三能级固体激光器是____激光器。",
+          "answerRaw": "红宝石",
+          "blanks": 1
+        },
+        {
+          "id": "fill-14",
+          "number": 14,
+          "prompt": "典型四能级固体激光器是____激光器。",
+          "answerRaw": "Nd:YAG（或Nd:YVO₄）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-15",
+          "number": 15,
+          "prompt": "泵浦方式包括光泵浦、气体放电、____、化学反应和电子束激励。",
+          "answerRaw": "电流注入",
+          "blanks": 1
+        },
+        {
+          "id": "fill-16",
+          "number": 16,
+          "prompt": "谐振腔的作用是提供____、选择____和____。",
+          "answerRaw": "光反馈；频率（纵模）；模式（横模）",
+          "blanks": 3
+        },
+        {
+          "id": "fill-17",
+          "number": 17,
+          "prompt": "激光振荡的阈值条件可写成 \\(R_1R_2e^{2(g_{\\mathrm{th}}-\\alpha)L}=\\)____。",
+          "answerRaw": "1",
+          "blanks": 1
+        },
+        {
+          "id": "fill-18",
+          "number": 18,
+          "prompt": "阈值增益公式是 \\(g_{\\mathrm{th}}=\\)____。",
+          "answerRaw": "\\(\\alpha+\\frac{1}{2L}\\ln\\frac1{R_1R_2}\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-19",
+          "number": 19,
+          "prompt": "激光器与放大器的根本区别是激光器有____。",
+          "answerRaw": "谐振腔反馈（正反馈）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-20",
+          "number": 20,
+          "prompt": "激光的四大特性是方向性好、____、____和亮度高。",
+          "answerRaw": "单色性好；相干性好",
+          "blanks": 2
+        },
+        {
+          "id": "fill-21",
+          "number": 21,
+          "prompt": "时间相干性用相干时间或____描述。",
+          "answerRaw": "相干长度",
+          "blanks": 1
+        },
+        {
+          "id": "fill-22",
+          "number": 22,
+          "prompt": "相干长度与线宽的关系近似为 \\(L_c\\approx\\)____。",
+          "answerRaw": "\\(c/\\Delta\\nu\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-23",
+          "number": 23,
+          "prompt": "激光方向性好是因为谐振腔只允许____传播的低损耗模式振荡。",
+          "answerRaw": "沿轴向（轴上）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-24",
+          "number": 24,
+          "prompt": "激光单色性好是因为输出____窄。",
+          "answerRaw": "线宽（光谱宽度）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-25",
+          "number": 25,
+          "prompt": "激光高亮度是因为能量在____和____上高度集中。",
+          "answerRaw": "空间；时间",
+          "blanks": 2
+        },
+        {
+          "id": "fill-26",
+          "number": 26,
+          "prompt": "激光的偏振性、可调谐性和____使其适合多种应用。",
+          "answerRaw": "可聚焦性",
+          "blanks": 1
+        },
+        {
+          "id": "fill-27",
+          "number": 27,
+          "prompt": "束腰越细，远场发散角越____。",
+          "answerRaw": "大",
+          "blanks": 1
+        },
+        {
+          "id": "fill-28",
+          "number": 28,
+          "prompt": "脉冲越短，频谱越____。",
+          "answerRaw": "宽",
+          "blanks": 1
+        },
+        {
+          "id": "fill-29",
+          "number": 29,
+          "prompt": "激光器产生激光的三个条件是泵浦激励、____和____。",
+          "answerRaw": "粒子数反转；谐振腔正反馈",
+          "blanks": 2
+        },
+        {
+          "id": "fill-30",
+          "number": 30,
+          "prompt": "自发辐射是激光器最初产生信号的____。",
+          "answerRaw": "种子光（噪声源）",
+          "blanks": 1
+        }
+      ]
+    },
+    {
+      "id": "fill-group-2",
+      "title": "谐振腔与高斯光束",
+      "from": 31,
+      "to": 70,
+      "questions": [
+        {
+          "id": "fill-31",
+          "number": 31,
+          "prompt": "共轴球面腔的 \\(g_1=\\)____，\\(g_2=\\)____。",
+          "answerRaw": "\\(1-L/R_1\\)；\\(1-L/R_2\\)",
+          "blanks": 2
+        },
+        {
+          "id": "fill-32",
+          "number": 32,
+          "prompt": "稳定腔条件是____。",
+          "answerRaw": "\\(0<g_1g_2<1\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-33",
+          "number": 33,
+          "prompt": "临界腔条件是 \\(g_1g_2=\\)____或____。",
+          "answerRaw": "0；1",
+          "blanks": 2
+        },
+        {
+          "id": "fill-34",
+          "number": 34,
+          "prompt": "非稳腔条件是____。",
+          "answerRaw": "\\(g_1g_2<0\\) 或 \\(g_1g_2>1\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-35",
+          "number": 35,
+          "prompt": "共焦腔的条件是 \\(R_1=R_2=\\)____，此时 \\(g_1=g_2=\\)____。",
+          "answerRaw": "\\(L\\)；0",
+          "blanks": 2
+        },
+        {
+          "id": "fill-36",
+          "number": 36,
+          "prompt": "平平腔的曲率半径 \\(R_1=R_2=\\)____，\\(g_1g_2=\\)____。",
+          "answerRaw": "\\(\\infty\\)；1",
+          "blanks": 2
+        },
+        {
+          "id": "fill-37",
+          "number": 37,
+          "prompt": "共心腔的条件是 \\(R_1=R_2=\\)____，\\(g_1g_2=\\)____。",
+          "answerRaw": "\\(L/2\\)；1",
+          "blanks": 2
+        },
+        {
+          "id": "fill-38",
+          "number": 38,
+          "prompt": "菲涅耳数定义为 \\(N=\\)____。",
+          "answerRaw": "\\(a^2/(\\lambda L)\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-39",
+          "number": 39,
+          "prompt": "菲涅耳数越大，衍射损耗越____。",
+          "answerRaw": "小",
+          "blanks": 1
+        },
+        {
+          "id": "fill-40",
+          "number": 40,
+          "prompt": "腔损耗包括输出损耗、吸收损耗、____、____和几何损耗。",
+          "answerRaw": "散射损耗；衍射损耗",
+          "blanks": 2
+        },
+        {
+          "id": "fill-41",
+          "number": 41,
+          "prompt": "光在腔内往返一周后横向场分布不变的模式称为____。",
+          "answerRaw": "自再现模（本征模）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-42",
+          "number": 42,
+          "prompt": "自再现模是衍射积分方程的____。",
+          "answerRaw": "本征函数",
+          "blanks": 1
+        },
+        {
+          "id": "fill-43",
+          "number": 43,
+          "prompt": "方形镜共焦腔的横模是____-____模。",
+          "answerRaw": "厄米；高斯",
+          "blanks": 2
+        },
+        {
+          "id": "fill-44",
+          "number": 44,
+          "prompt": "圆形镜共焦腔的横模是____-____模。",
+          "answerRaw": "拉盖尔；高斯",
+          "blanks": 2
+        },
+        {
+          "id": "fill-45",
+          "number": 45,
+          "prompt": "共焦腔镜面上基模光斑半径 \\(w_s=\\)____。",
+          "answerRaw": "\\(\\sqrt{\\lambda L/\\pi}\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-46",
+          "number": 46,
+          "prompt": "共焦腔的束腰位于____，其大小是镜面光斑的____倍。",
+          "answerRaw": "腔中心；\\(1/\\sqrt2\\)",
+          "blanks": 2
+        },
+        {
+          "id": "fill-47",
+          "number": 47,
+          "prompt": "一般稳定球面腔等价于一个____。",
+          "answerRaw": "共焦腔（等价共焦腔）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-48",
+          "number": 48,
+          "prompt": "高斯光束光强分布为 \\(I(r)=I_0\\exp(\\)____\\()\\)。",
+          "answerRaw": "\\(-2r^2/w^2(z)\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-49",
+          "number": 49,
+          "prompt": "高斯光束束腰半径记为____。",
+          "answerRaw": "\\(w_0\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-50",
+          "number": 50,
+          "prompt": "瑞利长度公式 \\(z_R=\\)____。",
+          "answerRaw": "\\(\\pi w_0^2/\\lambda\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-51",
+          "number": 51,
+          "prompt": "光斑半径随传播距离的公式 \\(w(z)=\\)____。",
+          "answerRaw": "\\(w_0\\sqrt{1+(z/z_R)^2}\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-52",
+          "number": 52,
+          "prompt": "远场发散角与束腰的关系 \\(\\theta\\approx\\)____。",
+          "answerRaw": "\\(\\lambda/(\\pi w_0)\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-53",
+          "number": 53,
+          "prompt": "在 \\(z=z_R\\) 处，光斑半径等于____。",
+          "answerRaw": "\\(\\sqrt2 w_0\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-54",
+          "number": 54,
+          "prompt": "束腰处波前曲率半径 \\(R(0)=\\)____。",
+          "answerRaw": "\\(\\infty\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-55",
+          "number": 55,
+          "prompt": "波前曲率最小时 \\(R_{\\min}=\\)____，位置在____处。",
+          "answerRaw": "\\(2z_R\\)；\\(z=\\pm z_R\\)",
+          "blanks": 2
+        },
+        {
+          "id": "fill-56",
+          "number": 56,
+          "prompt": "高斯光束 q 参数定义为 \\(1/q=\\)____。",
+          "answerRaw": "\\(1/R-i\\lambda/(\\pi w^2)\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-57",
+          "number": 57,
+          "prompt": "自由空间传播距离 \\(L\\) 后，\\(q_2=\\)____。",
+          "answerRaw": "\\(q_1+L\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-58",
+          "number": 58,
+          "prompt": "薄透镜对 q 参数的变换公式是____。",
+          "answerRaw": "\\(1/q_2=1/q_1-1/f\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-59",
+          "number": 59,
+          "prompt": "用薄透镜聚焦高斯光束，束腰越细，焦深越____。",
+          "answerRaw": "短",
+          "blanks": 1
+        },
+        {
+          "id": "fill-60",
+          "number": 60,
+          "prompt": "望远镜系统可用于高斯光束的____。",
+          "answerRaw": "准直（扩束准直）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-61",
+          "number": 61,
+          "prompt": "高斯光束的自再现条件是腔镜曲率半径等于该处____。",
+          "answerRaw": "波前曲率半径",
+          "blanks": 1
+        },
+        {
+          "id": "fill-62",
+          "number": 62,
+          "prompt": "光束衍射倍率因子定义为 \\(M^2=\\)____。",
+          "answerRaw": "\\(\\pi w_0\\theta/\\lambda\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-63",
+          "number": 63,
+          "prompt": "理想基模高斯光束的 \\(M^2=\\)____。",
+          "answerRaw": "1",
+          "blanks": 1
+        },
+        {
+          "id": "fill-64",
+          "number": 64,
+          "prompt": "\\(M^2\\) 越大，光束质量越____。",
+          "answerRaw": "差",
+          "blanks": 1
+        },
+        {
+          "id": "fill-65",
+          "number": 65,
+          "prompt": "非稳腔输出光束通常为____光束。",
+          "answerRaw": "环形（近环形）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-66",
+          "number": 66,
+          "prompt": "非稳腔适合____、____激光器。",
+          "answerRaw": "高功率；大口径",
+          "blanks": 2
+        },
+        {
+          "id": "fill-67",
+          "number": 67,
+          "prompt": "横模选择最常用的简单方法是加____。",
+          "answerRaw": "小孔光阑",
+          "blanks": 1
+        },
+        {
+          "id": "fill-68",
+          "number": 68,
+          "prompt": "纵模选择最常用方法有短腔法、____标准具和衍射光栅。",
+          "answerRaw": "F-P（法布里-珀罗）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-69",
+          "number": 69,
+          "prompt": "短腔法能选单纵模，是因为缩短腔长使____增大。",
+          "answerRaw": "纵模间隔",
+          "blanks": 1
+        },
+        {
+          "id": "fill-70",
+          "number": 70,
+          "prompt": "扫描干涉仪主要用于测量____和____。",
+          "answerRaw": "纵模间隔；线宽",
+          "blanks": 2
+        }
+      ]
+    },
+    {
+      "id": "fill-group-3",
+      "title": "增益、速率方程与振荡",
+      "from": 71,
+      "to": 110,
+      "questions": [
+        {
+          "id": "fill-71",
+          "number": 71,
+          "prompt": "谱线加宽的三种基本类型是自然加宽、____和____。",
+          "answerRaw": "碰撞（压力）；多普勒",
+          "blanks": 2
+        },
+        {
+          "id": "fill-72",
+          "number": 72,
+          "prompt": "自然加宽的线型是____型。",
+          "answerRaw": "洛伦兹",
+          "blanks": 1
+        },
+        {
+          "id": "fill-73",
+          "number": 73,
+          "prompt": "碰撞加宽又称____加宽，线型是____型。",
+          "answerRaw": "压力；洛伦兹",
+          "blanks": 2
+        },
+        {
+          "id": "fill-74",
+          "number": 74,
+          "prompt": "多普勒加宽的线型是____型，属于____加宽。",
+          "answerRaw": "高斯；非均匀",
+          "blanks": 2
+        },
+        {
+          "id": "fill-75",
+          "number": 75,
+          "prompt": "均匀加宽中所有原子的谱线中心频率____。",
+          "answerRaw": "相同",
+          "blanks": 1
+        },
+        {
+          "id": "fill-76",
+          "number": 76,
+          "prompt": "非均匀加宽中不同原子具有不同的____。",
+          "answerRaw": "中心频率",
+          "blanks": 1
+        },
+        {
+          "id": "fill-77",
+          "number": 77,
+          "prompt": "综合加宽的线型称为____型。",
+          "answerRaw": "沃伊特",
+          "blanks": 1
+        },
+        {
+          "id": "fill-78",
+          "number": 78,
+          "prompt": "线型函数满足归一化条件 \\(\\int g(\\nu)d\\nu=\\)____。",
+          "answerRaw": "1",
+          "blanks": 1
+        },
+        {
+          "id": "fill-79",
+          "number": 79,
+          "prompt": "自然加宽线宽 \\(\\Delta\\nu_N=\\)____。",
+          "answerRaw": "\\(1/(2\\pi\\tau_s)\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-80",
+          "number": 80,
+          "prompt": "多普勒线宽与温度的关系是 \\(\\propto\\)____。",
+          "answerRaw": "\\(\\sqrt T\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-81",
+          "number": 81,
+          "prompt": "粒子数反转时，反转粒子数密度 \\(\\Delta n=\\)____。",
+          "answerRaw": "\\(n_2-(g_2/g_1)n_1\\)（常近似 \\(n_2-n_1\\)）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-82",
+          "number": 82,
+          "prompt": "小信号增益系数 \\(g_0=\\)____。",
+          "answerRaw": "\\(\\Delta n\\,\\sigma_{21}\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-83",
+          "number": 83,
+          "prompt": "受激辐射截面与线型函数成____比。",
+          "answerRaw": "正比（成正比）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-84",
+          "number": 84,
+          "prompt": "均匀加宽增益饱和公式 \\(g=\\)____。",
+          "answerRaw": "\\(g_0/(1+I/I_s)\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-85",
+          "number": 85,
+          "prompt": "均匀加宽饱和光强 \\(I_s=\\)____。",
+          "answerRaw": "\\(h\\nu/(\\sigma\\tau_2)\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-86",
+          "number": 86,
+          "prompt": "非均匀加宽增益饱和公式 \\(g=\\)____。",
+          "answerRaw": "\\(g_0/\\sqrt{1+I/I_s}\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-87",
+          "number": 87,
+          "prompt": "非均匀加宽强光饱和时，增益曲线出现____。",
+          "answerRaw": "烧孔（凹陷）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-88",
+          "number": 88,
+          "prompt": "烧孔效应只出现在____加宽中。",
+          "answerRaw": "非均匀",
+          "blanks": 1
+        },
+        {
+          "id": "fill-89",
+          "number": 89,
+          "prompt": "激光纵模频率 \\(\\nu_q=\\)____。",
+          "answerRaw": "\\(qc/(2nL)\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-90",
+          "number": 90,
+          "prompt": "纵模间隔 \\(\\Delta\\nu_q=\\)____。",
+          "answerRaw": "\\(c/(2nL)\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-91",
+          "number": 91,
+          "prompt": "增益带宽内可起振纵模数 \\(N\\approx\\)____。",
+          "answerRaw": "\\(\\Delta\\nu_g/\\Delta\\nu_q\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-92",
+          "number": 92,
+          "prompt": "均匀加宽多模振荡时存在____。",
+          "answerRaw": "模式竞争",
+          "blanks": 1
+        },
+        {
+          "id": "fill-93",
+          "number": 93,
+          "prompt": "非均匀加宽激光器容易实现____振荡。",
+          "answerRaw": "多纵模（多模）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-94",
+          "number": 94,
+          "prompt": "阈值反转粒子数 \\(\\Delta n_{\\mathrm{th}}=\\)____。",
+          "answerRaw": "\\(g_{\\mathrm{th}}/\\sigma\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-95",
+          "number": 95,
+          "prompt": "输出镜透射率过小，输出功率____。",
+          "answerRaw": "偏小",
+          "blanks": 1
+        },
+        {
+          "id": "fill-96",
+          "number": 96,
+          "prompt": "输出镜透射率过大，阈值____。",
+          "answerRaw": "升高",
+          "blanks": 1
+        },
+        {
+          "id": "fill-97",
+          "number": 97,
+          "prompt": "存在一个使输出功率最大的____。",
+          "answerRaw": "最佳输出耦合率",
+          "blanks": 1
+        },
+        {
+          "id": "fill-98",
+          "number": 98,
+          "prompt": "弛豫振荡是____数和____数的阻尼振荡。",
+          "answerRaw": "反转粒子；光子",
+          "blanks": 2
+        },
+        {
+          "id": "fill-99",
+          "number": 99,
+          "prompt": "弛豫振荡在泵浦____阈值时最明显。",
+          "answerRaw": "刚超过",
+          "blanks": 1
+        },
+        {
+          "id": "fill-100",
+          "number": 100,
+          "prompt": "单模激光器线宽极限称为____线宽。",
+          "answerRaw": "肖洛-汤斯",
+          "blanks": 1
+        },
+        {
+          "id": "fill-101",
+          "number": 101,
+          "prompt": "线宽极限说明输出功率越大、腔损耗越____，线宽越窄。",
+          "answerRaw": "小",
+          "blanks": 1
+        },
+        {
+          "id": "fill-102",
+          "number": 102,
+          "prompt": "频率牵引使激光频率偏向____中心。",
+          "answerRaw": "增益曲线（增益中心）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-103",
+          "number": 103,
+          "prompt": "频率牵引的原因是增益介质的____。",
+          "answerRaw": "色散",
+          "blanks": 1
+        },
+        {
+          "id": "fill-104",
+          "number": 104,
+          "prompt": "三能级系统粒子数反转需要抽走____以上的基态粒子。",
+          "answerRaw": "一半（50%）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-105",
+          "number": 105,
+          "prompt": "四能级系统激光下能级通过____快速排空。",
+          "answerRaw": "无辐射弛豫",
+          "blanks": 1
+        },
+        {
+          "id": "fill-106",
+          "number": 106,
+          "prompt": "气体激光器气压升高，____加宽增强。",
+          "answerRaw": "碰撞",
+          "blanks": 1
+        },
+        {
+          "id": "fill-107",
+          "number": 107,
+          "prompt": "He-Ne 632.8 nm 的多普勒线宽约为____GHz。",
+          "answerRaw": "1.5",
+          "blanks": 1
+        },
+        {
+          "id": "fill-108",
+          "number": 108,
+          "prompt": "多普勒线宽与原子质量的关系是 \\(\\propto\\)____。",
+          "answerRaw": "\\(1/\\sqrt M\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-109",
+          "number": 109,
+          "prompt": "小信号时反转粒子数____，增益系数近似常数。",
+          "answerRaw": "不变（稳定）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-110",
+          "number": 110,
+          "prompt": "增益饱和的物理原因是强光消耗了____。",
+          "answerRaw": "反转粒子数",
+          "blanks": 1
+        }
+      ]
+    },
+    {
+      "id": "fill-group-4",
+      "title": "放大、调Q与锁模",
+      "from": 111,
+      "to": 150,
+      "questions": [
+        {
+          "id": "fill-111",
+          "number": 111,
+          "prompt": "放大器按工作方式分为连续放大器和____放大器。",
+          "answerRaw": "脉冲",
+          "blanks": 1
+        },
+        {
+          "id": "fill-112",
+          "number": 112,
+          "prompt": "放大器按反馈分为行波放大器和____放大器。",
+          "answerRaw": "再生",
+          "blanks": 1
+        },
+        {
+          "id": "fill-113",
+          "number": 113,
+          "prompt": "小信号放大器增益 \\(G=\\)____。",
+          "answerRaw": "\\(e^{g_0L}\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-114",
+          "number": 114,
+          "prompt": "强信号时放大器出现____，增益下降。",
+          "answerRaw": "增益饱和",
+          "blanks": 1
+        },
+        {
+          "id": "fill-115",
+          "number": 115,
+          "prompt": "脉冲放大要求脉宽远小于____。",
+          "answerRaw": "上能级寿命 \\(\\tau_2\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-116",
+          "number": 116,
+          "prompt": "脉冲放大器可提取的储能约为 \\(E\\approx\\)____。",
+          "answerRaw": "\\(\\frac12h\\nu V\\Delta n_i\\)",
+          "blanks": 1,
+          "note": "1/2 的系数取决于能级模型和 Δnᵢ 的定义；若 Δnᵢ 是初始反转粒子数密度，常写 E≈hνVΔnᵢ。考试按老师给定模型作答。"
+        },
+        {
+          "id": "fill-117",
+          "number": 117,
+          "prompt": "ASE的中文名称是____。",
+          "answerRaw": "放大的自发辐射",
+          "blanks": 1
+        },
+        {
+          "id": "fill-118",
+          "number": 118,
+          "prompt": "ASE会消耗____，降低信号增益。",
+          "answerRaw": "反转粒子数（储能）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-119",
+          "number": 119,
+          "prompt": "抑制ASE的方法有端面斜切、空间滤波、____和限孔。",
+          "answerRaw": "级间隔离器",
+          "blanks": 1
+        },
+        {
+          "id": "fill-120",
+          "number": 120,
+          "prompt": "多级放大器级间要加____防止后级光返回前级。",
+          "answerRaw": "隔离器",
+          "blanks": 1
+        },
+        {
+          "id": "fill-121",
+          "number": 121,
+          "prompt": "EDFA的中文名称是____。",
+          "answerRaw": "掺铒光纤放大器",
+          "blanks": 1
+        },
+        {
+          "id": "fill-122",
+          "number": 122,
+          "prompt": "EDFA的泵浦波长常用____nm或____nm。",
+          "answerRaw": "980；1480",
+          "blanks": 2
+        },
+        {
+          "id": "fill-123",
+          "number": 123,
+          "prompt": "调Q中Q值定义为 \\(Q=\\)____。",
+          "answerRaw": "\\(2\\pi\\nu E_{\\mathrm{stored}}/P_{\\mathrm{loss}}\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-124",
+          "number": 124,
+          "prompt": "调Q的基本过程是先____Q值储能，再____Q值输出。",
+          "answerRaw": "低；高",
+          "blanks": 2
+        },
+        {
+          "id": "fill-125",
+          "number": 125,
+          "prompt": "调Q脉冲宽度通常为____量级。",
+          "answerRaw": "纳秒（ns）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-126",
+          "number": 126,
+          "prompt": "电光调Q利用____效应。",
+          "answerRaw": "电光（泡克耳斯）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-127",
+          "number": 127,
+          "prompt": "声光调Q利用____形成的折射率光栅。",
+          "answerRaw": "超声波",
+          "blanks": 1
+        },
+        {
+          "id": "fill-128",
+          "number": 128,
+          "prompt": "被动调Q利用____吸收体的漂白效应。",
+          "answerRaw": "可饱和",
+          "blanks": 1
+        },
+        {
+          "id": "fill-129",
+          "number": 129,
+          "prompt": "常用被动调Q晶体是____。",
+          "answerRaw": "Cr⁴⁺:YAG（或SESAM）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-130",
+          "number": 130,
+          "prompt": "转镜调Q属于____式调Q。",
+          "answerRaw": "机械",
+          "blanks": 1
+        },
+        {
+          "id": "fill-131",
+          "number": 131,
+          "prompt": "电光调Q的半波电压公式（横向） \\(V_\\pi=\\)____。",
+          "answerRaw": "\\(\\lambda d/(2n^3rL)\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-132",
+          "number": 132,
+          "prompt": "声光开关时间约为 \\(\\tau\\approx\\)____。",
+          "answerRaw": "\\(d/v_s\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-133",
+          "number": 133,
+          "prompt": "调Q脉冲峰值功率近似 \\(P_{\\mathrm{peak}}\\approx\\)____。",
+          "answerRaw": "\\(0.88E/\\Delta t\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-134",
+          "number": 134,
+          "prompt": "调Q能量主要由____决定。",
+          "answerRaw": "初始反转粒子数（储能）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-135",
+          "number": 135,
+          "prompt": "锁模的本质是锁定____。",
+          "answerRaw": "纵模相位",
+          "blanks": 1
+        },
+        {
+          "id": "fill-136",
+          "number": 136,
+          "prompt": "锁模脉冲重复频率 \\(f_{\\mathrm{rep}}=\\)____。",
+          "answerRaw": "\\(c/(2nL)\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-137",
+          "number": 137,
+          "prompt": "锁模脉冲宽度量级为 \\(\\Delta t\\sim\\)____。",
+          "answerRaw": "\\(1/(N\\Delta\\nu)\\)",
+          "blanks": 1,
+          "note": "此处 Δν 指被锁定的总光谱宽度；更严谨地写 Δt∼1/(NΔν_q)，其中纵模间隔 Δν_q=c/(2nL)。"
+        },
+        {
+          "id": "fill-138",
+          "number": 138,
+          "prompt": "锁模脉冲峰值光强约为平均光强的____倍。",
+          "answerRaw": "\\(N\\)（纵模数）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-139",
+          "number": 139,
+          "prompt": "高斯脉冲时间带宽积约为____。",
+          "answerRaw": "0.441",
+          "blanks": 1
+        },
+        {
+          "id": "fill-140",
+          "number": 140,
+          "prompt": "主动锁模的调制频率应等于____。",
+          "answerRaw": "纵模间隔",
+          "blanks": 1
+        },
+        {
+          "id": "fill-141",
+          "number": 141,
+          "prompt": "主动锁模分为____调制和____调制。",
+          "answerRaw": "振幅；相位",
+          "blanks": 2
+        },
+        {
+          "id": "fill-142",
+          "number": 142,
+          "prompt": "被动锁模常用____吸收体。",
+          "answerRaw": "可饱和",
+          "blanks": 1
+        },
+        {
+          "id": "fill-143",
+          "number": 143,
+          "prompt": "同步泵浦锁模要求泵浦脉冲周期等于____。",
+          "answerRaw": "谐振腔往返时间",
+          "blanks": 1
+        },
+        {
+          "id": "fill-144",
+          "number": 144,
+          "prompt": "自锁模的典型机理是____透镜效应。",
+          "answerRaw": "克尔",
+          "blanks": 1
+        },
+        {
+          "id": "fill-145",
+          "number": 145,
+          "prompt": "超短脉冲测量常用____法。",
+          "answerRaw": "自相关",
+          "blanks": 1
+        },
+        {
+          "id": "fill-146",
+          "number": 146,
+          "prompt": "测量脉冲相位和啁啾的常用方法有____和SPIDER。",
+          "answerRaw": "FROG",
+          "blanks": 1
+        },
+        {
+          "id": "fill-147",
+          "number": 147,
+          "prompt": "锁模激光器输出的是____脉冲序列。",
+          "answerRaw": "超短（皮秒/飞秒）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-148",
+          "number": 148,
+          "prompt": "调Q输出通常是____脉冲。",
+          "answerRaw": "单个巨",
+          "blanks": 1
+        },
+        {
+          "id": "fill-149",
+          "number": 149,
+          "prompt": "锁模的重复频率由____决定。",
+          "answerRaw": "腔长（纵模间隔）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-150",
+          "number": 150,
+          "prompt": "调Q与锁模相比，脉宽更宽的是____。",
+          "answerRaw": "调Q",
+          "blanks": 1
+        }
+      ]
+    },
+    {
+      "id": "fill-group-5",
+      "title": "调制、稳频与非线性",
+      "from": 151,
+      "to": 190,
+      "questions": [
+        {
+          "id": "fill-151",
+          "number": 151,
+          "prompt": "调制是将信息加载到激光的振幅、频率、相位、____或偏振上。",
+          "answerRaw": "强度",
+          "blanks": 1
+        },
+        {
+          "id": "fill-152",
+          "number": 152,
+          "prompt": "按调制器位置分为____调制和____调制。",
+          "answerRaw": "内；外",
+          "blanks": 2
+        },
+        {
+          "id": "fill-153",
+          "number": 153,
+          "prompt": "内调制的例子有半导体激光器____调制和调Q。",
+          "answerRaw": "直接（电流）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-154",
+          "number": 154,
+          "prompt": "电光效应中折射率变化与电场成正比的是____效应。",
+          "answerRaw": "泡克耳斯",
+          "blanks": 1
+        },
+        {
+          "id": "fill-155",
+          "number": 155,
+          "prompt": "折射率变化与电场平方成正比的是____效应。",
+          "answerRaw": "克尔",
+          "blanks": 1
+        },
+        {
+          "id": "fill-156",
+          "number": 156,
+          "prompt": "电光强度调制器由起偏器、____和检偏器组成。",
+          "answerRaw": "电光晶体",
+          "blanks": 1
+        },
+        {
+          "id": "fill-157",
+          "number": 157,
+          "prompt": "电光相位调制不需要____。",
+          "answerRaw": "检偏器",
+          "blanks": 1
+        },
+        {
+          "id": "fill-158",
+          "number": 158,
+          "prompt": "电光波导调制器的优点是电压低、____高。",
+          "answerRaw": "带宽",
+          "blanks": 1
+        },
+        {
+          "id": "fill-159",
+          "number": 159,
+          "prompt": "声光效应是超声波形成周期____光栅。",
+          "answerRaw": "折射率",
+          "blanks": 1
+        },
+        {
+          "id": "fill-160",
+          "number": 160,
+          "prompt": "声光衍射分为布拉格衍射和____衍射。",
+          "answerRaw": "拉曼-纳斯",
+          "blanks": 1
+        },
+        {
+          "id": "fill-161",
+          "number": 161,
+          "prompt": "布拉格条件（介质内）是 \\(2\\Lambda\\sin\\theta_B=\\)____。",
+          "answerRaw": "\\(\\lambda/n\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-162",
+          "number": 162,
+          "prompt": "改变超声功率可改变____，改变超声频率可改变____。",
+          "answerRaw": "衍射光强；衍射角（偏转角）",
+          "blanks": 2
+        },
+        {
+          "id": "fill-163",
+          "number": 163,
+          "prompt": "法拉第旋转角 \\(\\theta=\\)____。",
+          "answerRaw": "\\(VBL\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-164",
+          "number": 164,
+          "prompt": "磁光隔离器利用法拉第效应的____性。",
+          "answerRaw": "非互易",
+          "blanks": 1
+        },
+        {
+          "id": "fill-165",
+          "number": 165,
+          "prompt": "半导体激光器直接调制时，高速下会出现频率____。",
+          "answerRaw": "啁啾",
+          "blanks": 1
+        },
+        {
+          "id": "fill-166",
+          "number": 166,
+          "prompt": "空间光调制器的典型器件有液晶空间光调制器和____。",
+          "answerRaw": "DMD（数字微镜器件）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-167",
+          "number": 167,
+          "prompt": "频率稳定度描述同一台激光器频率随____的变化。",
+          "answerRaw": "时间",
+          "blanks": 1
+        },
+        {
+          "id": "fill-168",
+          "number": 168,
+          "prompt": "复现性描述不同装置或时间频率能否回到____。",
+          "answerRaw": "同一频率（标准值）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-169",
+          "number": 169,
+          "prompt": "稳频系统由参考谱线、____、伺服电路和执行机构组成。",
+          "answerRaw": "鉴频器",
+          "blanks": 1
+        },
+        {
+          "id": "fill-170",
+          "number": 170,
+          "prompt": "兰姆凹陷出现在气体激光器增益曲线的____。",
+          "answerRaw": "中心",
+          "blanks": 1
+        },
+        {
+          "id": "fill-171",
+          "number": 171,
+          "prompt": "兰姆凹陷稳频以凹陷的____作为参考频率。",
+          "answerRaw": "中心",
+          "blanks": 1
+        },
+        {
+          "id": "fill-172",
+          "number": 172,
+          "prompt": "塞曼效应稳频利用____使能级分裂。",
+          "answerRaw": "磁场",
+          "blanks": 1
+        },
+        {
+          "id": "fill-173",
+          "number": 173,
+          "prompt": "饱和吸收稳频又称____稳频。",
+          "answerRaw": "反兰姆凹陷",
+          "blanks": 1
+        },
+        {
+          "id": "fill-174",
+          "number": 174,
+          "prompt": "饱和吸收稳频常用参考分子有碘和____。",
+          "answerRaw": "甲烷",
+          "blanks": 1
+        },
+        {
+          "id": "fill-175",
+          "number": 175,
+          "prompt": "拍频测量中，两台激光的差频 \\(f_b=\\)____。",
+          "answerRaw": "\\(|f_1-f_2|\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-176",
+          "number": 176,
+          "prompt": "非线性极化 \\(P=\\varepsilon_0(\\chi^{(1)}E+\\chi^{(2)}E^2+\\)____\\()\\)。",
+          "answerRaw": "\\(\\chi^{(3)}E^3\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-177",
+          "number": 177,
+          "prompt": "二阶非线性效应产生倍频、和频、差频和____。",
+          "answerRaw": "光参量振荡（OPO）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-178",
+          "number": 178,
+          "prompt": "三阶非线性效应产生克尔效应、四波混频和____。",
+          "answerRaw": "受激拉曼散射（或自相位调制）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-179",
+          "number": 179,
+          "prompt": "倍频的频率关系是 \\(\\omega_2=\\)____。",
+          "answerRaw": "\\(2\\omega_1\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-180",
+          "number": 180,
+          "prompt": "倍频相位匹配条件是 \\(\\Delta k=\\)____。",
+          "answerRaw": "0",
+          "blanks": 1
+        },
+        {
+          "id": "fill-181",
+          "number": 181,
+          "prompt": "相位匹配方法有角度匹配、温度匹配和____匹配。",
+          "answerRaw": "准相位",
+          "blanks": 1
+        },
+        {
+          "id": "fill-182",
+          "number": 182,
+          "prompt": "准相位匹配使用____极化晶体。",
+          "answerRaw": "周期性",
+          "blanks": 1
+        },
+        {
+          "id": "fill-183",
+          "number": 183,
+          "prompt": "1064 nm 倍频后波长为____nm。",
+          "answerRaw": "532",
+          "blanks": 1
+        },
+        {
+          "id": "fill-184",
+          "number": 184,
+          "prompt": "光参量振荡的频率关系是 \\(\\omega_p=\\)____。",
+          "answerRaw": "\\(\\omega_s+\\omega_i\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-185",
+          "number": 185,
+          "prompt": "受激拉曼散射产生____光。",
+          "answerRaw": "斯托克斯",
+          "blanks": 1
+        },
+        {
+          "id": "fill-186",
+          "number": 186,
+          "prompt": "三倍频常用 1064 nm 与 532 nm 和频产生____nm 紫外光。",
+          "answerRaw": "355",
+          "blanks": 1
+        },
+        {
+          "id": "fill-187",
+          "number": 187,
+          "prompt": "光学相位共轭可补偿光束的____畸变。",
+          "answerRaw": "波前（相位）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-188",
+          "number": 188,
+          "prompt": "相位共轭的实现方法有四波混频和____。",
+          "answerRaw": "受激散射（光折变）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-189",
+          "number": 189,
+          "prompt": "倍频效率与基频光强的____次方成正比（小信号）。",
+          "answerRaw": "1（一次方）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-190",
+          "number": 190,
+          "prompt": "倍频效率与晶体长度的____次方成正比（小信号）。",
+          "answerRaw": "2（平方）",
+          "blanks": 1
+        }
+      ]
+    },
+    {
+      "id": "fill-group-6",
+      "title": "光纤传输与典型器件",
+      "from": 191,
+      "to": 220,
+      "questions": [
+        {
+          "id": "fill-191",
+          "number": 191,
+          "prompt": "光纤由纤芯、____和涂覆层组成。",
+          "answerRaw": "包层",
+          "blanks": 1
+        },
+        {
+          "id": "fill-192",
+          "number": 192,
+          "prompt": "光纤传光依靠纤芯—包层界面的____。",
+          "answerRaw": "全反射",
+          "blanks": 1
+        },
+        {
+          "id": "fill-193",
+          "number": 193,
+          "prompt": "全反射条件要求入射角大于____。",
+          "answerRaw": "临界角",
+          "blanks": 1
+        },
+        {
+          "id": "fill-194",
+          "number": 194,
+          "prompt": "数值孔径公式 \\(NA=\\)____。",
+          "answerRaw": "\\(\\sqrt{n_1^2-n_2^2}\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-195",
+          "number": 195,
+          "prompt": "归一化频率公式 \\(V=\\)____。",
+          "answerRaw": "\\(\\frac{2\\pi a}{\\lambda}NA\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-196",
+          "number": 196,
+          "prompt": "阶跃光纤单模条件 \\(V<\\)____。",
+          "answerRaw": "2.405",
+          "blanks": 1
+        },
+        {
+          "id": "fill-197",
+          "number": 197,
+          "prompt": "光纤损耗单位是____。",
+          "answerRaw": "dB/km",
+          "blanks": 1
+        },
+        {
+          "id": "fill-198",
+          "number": 198,
+          "prompt": "光纤损耗主要来源有吸收损耗、____损耗和弯曲损耗。",
+          "answerRaw": "散射",
+          "blanks": 1
+        },
+        {
+          "id": "fill-199",
+          "number": 199,
+          "prompt": "瑞利散射损耗与波长的____次方成反比。",
+          "answerRaw": "4（四次方）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-200",
+          "number": 200,
+          "prompt": "光纤低损耗窗口主要有1310 nm和____nm。",
+          "answerRaw": "1550",
+          "blanks": 1
+        },
+        {
+          "id": "fill-201",
+          "number": 201,
+          "prompt": "模间色散只明显存在于____光纤中。",
+          "answerRaw": "多模",
+          "blanks": 1
+        },
+        {
+          "id": "fill-202",
+          "number": 202,
+          "prompt": "材料色散由____随波长变化引起。",
+          "answerRaw": "折射率",
+          "blanks": 1
+        },
+        {
+          "id": "fill-203",
+          "number": 203,
+          "prompt": "波导色散由____分布随波长变化引起。",
+          "answerRaw": "模场（光场）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-204",
+          "number": 204,
+          "prompt": "偏振模色散英文缩写是____。",
+          "answerRaw": "PMD",
+          "blanks": 1
+        },
+        {
+          "id": "fill-205",
+          "number": 205,
+          "prompt": "光纤孤子是____效应与色散平衡的结果。",
+          "answerRaw": "非线性（自相位调制）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-206",
+          "number": 206,
+          "prompt": "光纤非线性效应包括自相位调制、____、四波混频和受激散射。",
+          "answerRaw": "交叉相位调制",
+          "blanks": 1
+        },
+        {
+          "id": "fill-207",
+          "number": 207,
+          "prompt": "大气湍流会造成光束闪烁、漂移和____畸变。",
+          "answerRaw": "波前",
+          "blanks": 1
+        },
+        {
+          "id": "fill-208",
+          "number": 208,
+          "prompt": "水下传输常用____波段。",
+          "answerRaw": "蓝绿",
+          "blanks": 1
+        },
+        {
+          "id": "fill-209",
+          "number": 209,
+          "prompt": "Nd:YAG 的激光波长是____nm。",
+          "answerRaw": "1064",
+          "blanks": 1
+        },
+        {
+          "id": "fill-210",
+          "number": 210,
+          "prompt": "Nd:YAG 倍频后波长为____nm。",
+          "answerRaw": "532",
+          "blanks": 1
+        },
+        {
+          "id": "fill-211",
+          "number": 211,
+          "prompt": "He-Ne 激光器波长为____nm。",
+          "answerRaw": "632.8",
+          "blanks": 1
+        },
+        {
+          "id": "fill-212",
+          "number": 212,
+          "prompt": "CO₂ 激光器波长为____μm。",
+          "answerRaw": "10.6",
+          "blanks": 1
+        },
+        {
+          "id": "fill-213",
+          "number": 213,
+          "prompt": "红宝石激光器波长为____nm。",
+          "answerRaw": "694.3",
+          "blanks": 1
+        },
+        {
+          "id": "fill-214",
+          "number": 214,
+          "prompt": "Ti:sapphire 激光器可产生____脉冲。",
+          "answerRaw": "飞秒",
+          "blanks": 1
+        },
+        {
+          "id": "fill-215",
+          "number": 215,
+          "prompt": "掺铒光纤放大器英文缩写是____。",
+          "answerRaw": "EDFA",
+          "blanks": 1
+        },
+        {
+          "id": "fill-216",
+          "number": 216,
+          "prompt": "半导体激光器的泵浦方式是____注入。",
+          "answerRaw": "电流",
+          "blanks": 1
+        },
+        {
+          "id": "fill-217",
+          "number": 217,
+          "prompt": "半导体激光器双异质结的作用是限制载流子和____。",
+          "answerRaw": "光",
+          "blanks": 1
+        },
+        {
+          "id": "fill-218",
+          "number": 218,
+          "prompt": "半导体激光器阈值电流随温度升高而____。",
+          "answerRaw": "增大",
+          "blanks": 1
+        },
+        {
+          "id": "fill-219",
+          "number": 219,
+          "prompt": "半导体激光器的单纵模器件是____。",
+          "answerRaw": "DFB（分布反馈激光器）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-220",
+          "number": 220,
+          "prompt": "半导体光放大器英文缩写是____。",
+          "answerRaw": "SOA",
+          "blanks": 1
+        }
+      ]
+    },
+    {
+      "id": "fill-group-7",
+      "title": "高频易错填空",
+      "from": 221,
+      "to": 240,
+      "questions": [
+        {
+          "id": "fill-221",
+          "number": 221,
+          "prompt": "受激辐射不是“同一个光子”，而是产生一个____的光子。",
+          "answerRaw": "同频率、同相位、同方向、同偏振",
+          "blanks": 1
+        },
+        {
+          "id": "fill-222",
+          "number": 222,
+          "prompt": "粒子数反转是____能级粒子数多于____能级。",
+          "answerRaw": "高；低",
+          "blanks": 2
+        },
+        {
+          "id": "fill-223",
+          "number": 223,
+          "prompt": "阈值公式分母是____，不是 \\(L\\)。",
+          "answerRaw": "\\(2L\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-224",
+          "number": 224,
+          "prompt": "稳定腔判据不能写成 \\(g_1g_2\\le1\\)，因为等于1属于____腔。",
+          "answerRaw": "临界腔（g₁g₂=1 属于临界腔；“非稳”是 g₁g₂<0 或 >1，不能并列）",
+          "blanks": 1,
+          "sourceAnswerRaw": "临界（或非稳）",
+          "corrected": true
+        },
+        {
+          "id": "fill-225",
+          "number": 225,
+          "prompt": "高斯光束发散角公式中的 \\(\\theta\\) 是____角。",
+          "answerRaw": "半",
+          "blanks": 1
+        },
+        {
+          "id": "fill-226",
+          "number": 226,
+          "prompt": "在 \\(z=z_R\\) 处光斑是束腰的____倍，不是2倍。",
+          "answerRaw": "\\(\\sqrt2\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-227",
+          "number": 227,
+          "prompt": "均匀加宽饱和分母是____，非均匀加宽是____。",
+          "answerRaw": "\\(1+I/I_s\\)；\\(\\sqrt{1+I/I_s}\\)",
+          "blanks": 2
+        },
+        {
+          "id": "fill-228",
+          "number": 228,
+          "prompt": "烧孔只发生在____加宽。",
+          "answerRaw": "非均匀",
+          "blanks": 1
+        },
+        {
+          "id": "fill-229",
+          "number": 229,
+          "prompt": "纵模公式中不能漏掉____。",
+          "answerRaw": "折射率 \\(n\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-230",
+          "number": 230,
+          "prompt": "模式竞争发生在____加宽中。",
+          "answerRaw": "均匀",
+          "blanks": 1
+        },
+        {
+          "id": "fill-231",
+          "number": 231,
+          "prompt": "弛豫振荡发生在泵浦____阈值的瞬态。",
+          "answerRaw": "刚超过",
+          "blanks": 1
+        },
+        {
+          "id": "fill-232",
+          "number": 232,
+          "prompt": "调Q改变的是____，锁模改变的是____。",
+          "answerRaw": "腔损耗（Q值）；纵模相位",
+          "blanks": 2
+        },
+        {
+          "id": "fill-233",
+          "number": 233,
+          "prompt": "调Q脉宽是____量级，锁模是____量级。",
+          "answerRaw": "纳秒；皮秒/飞秒",
+          "blanks": 2
+        },
+        {
+          "id": "fill-234",
+          "number": 234,
+          "prompt": "主动锁模调制频率等于____。",
+          "answerRaw": "纵模间隔 \\(c/(2nL)\\)",
+          "blanks": 1
+        },
+        {
+          "id": "fill-235",
+          "number": 235,
+          "prompt": "电光强度调制器离不开____。",
+          "answerRaw": "起偏器和检偏器",
+          "blanks": 1
+        },
+        {
+          "id": "fill-236",
+          "number": 236,
+          "prompt": "法拉第效应旋转方向与光传播方向____。",
+          "answerRaw": "无关（非互易）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-237",
+          "number": 237,
+          "prompt": "兰姆凹陷在增益曲线____，饱和吸收峰在吸收线____。",
+          "answerRaw": "中心；中心",
+          "blanks": 2
+        },
+        {
+          "id": "fill-238",
+          "number": 238,
+          "prompt": "倍频相位匹配要求基频光与倍频光____相速度匹配。",
+          "answerRaw": "相同（相等）",
+          "blanks": 1
+        },
+        {
+          "id": "fill-239",
+          "number": 239,
+          "prompt": "光纤单模条件中的2.405来自____函数的第一个零点。",
+          "answerRaw": "贝塞尔",
+          "blanks": 1
+        },
+        {
+          "id": "fill-240",
+          "number": 240,
+          "prompt": "EDFA是放大器还是激光器？____。",
+          "answerRaw": "放大器",
+          "blanks": 1
+        }
+      ]
+    }
+  ],
+  "total": 240
+}

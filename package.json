@@ -1,0 +1,26 @@
+{
+  "name": "laser-review-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "激光原理 × 激光技术：零基础、手机优先的互动复习站",
+  "scripts": {
+    "content": "python scripts/extract_sources.py && node scripts/build-content.mjs",
+    "dev": "vite --host 127.0.0.1",
+    "build": "python scripts/extract_sources.py && node scripts/build-content.mjs && vite build && node scripts/postbuild.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "check": "node scripts/check-content.mjs",
+    "test:e2e": "node tests/e2e.mjs"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3",
+    "katex": "^0.16.22",
+    "markdown-it": "^14.1.0",
+    "markdown-it-container": "^4.0.0",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.55.0",
+    "vite": "^7.1.3"
+  }
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "start",
+    "order": 0,
+    "code": "预备",
+    "title": "零基础预备课",
+    "subtitle": "先把波、光子、能级和单位补齐",
+    "description": "没学过《激光原理》也能开始：用四节短课搭好后续 33 节内容需要的语言和数学台阶。",
+    "accent": "#0ea5e9",
+    "soft": "#e0f2fe",
+    "icon": "sparkles"
+  },
+  {
+    "id": "laser",
+    "order": 1,
+    "code": "模块 01",
+    "title": "激光是怎样诞生的",
+    "subtitle": "光子、三种辐射、粒子数反转与振荡阈值",
+    "description": "从单个光子到一束激光：弄清受激辐射为什么能放大光，以及谐振腔和阈值为什么缺一不可。",
+    "accent": "#e11d48",
+    "soft": "#ffe4e6",
+    "icon": "zap"
+  },
+  {
+    "id": "cavity",
+    "order": 2,
+    "code": "模块 02",
+    "title": "光腔与高斯光束",
+    "subtitle": "稳定判据、模式、q 参数、聚焦准直与选模",
+    "description": "激光不是一根理想直线：它在谐振腔里形成模式，出射后按高斯光束传播。这里是计算题的第一座大山。",
+    "accent": "#7c3aed",
+    "soft": "#ede9fe",
+    "icon": "orbit"
+  },
+  {
+    "id": "gain",
+    "order": 3,
+    "code": "模块 03",
+    "title": "增益、振荡、放大与脉冲",
+    "subtitle": "加宽、烧孔、模式竞争、调 Q 与锁模",
+    "description": "从“能出光”到“出好光、出强光、出短脉冲”：理解增益饱和、放大器、调 Q 与锁模的分工。",
+    "accent": "#d97706",
+    "soft": "#fef3c7",
+    "icon": "activity"
+  },
+  {
+    "id": "control",
+    "order": 4,
+    "code": "模块 04",
+    "title": "控制、稳频与非线性",
+    "subtitle": "电光/声光调制、稳频、倍频、OPO 与拉曼",
+    "description": "让激光承载信息、稳住频率、换出新的波长：掌握调制器结构、相位匹配与常用稳频方案。",
+    "accent": "#0891b2",
+    "soft": "#cffafe",
+    "icon": "sliders"
+  },
+  {
+    "id": "devices",
+    "order": 5,
+    "code": "模块 05",
+    "title": "光纤、传输与典型激光器",
+    "subtitle": "NA、V、损耗色散、器件谱系与半导体激光器",
+    "description": "把激光送进光纤、送上自由空间，再认识 Nd:YAG、He-Ne、CO₂、EDFA 和半导体激光器这些“熟面孔”。",
+    "accent": "#059669",
+    "soft": "#d1fae5",
+    "icon": "radio"
+  }
+]
