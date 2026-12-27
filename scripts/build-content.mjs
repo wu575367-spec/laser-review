@@ -180,7 +180,7 @@ const formulas = flat.flatMap((l) => (l.formulas || []).map((f, i) => ({
   texHtml: ''
 })));
 const manifest = {
-  generatedAt: new Date().toISOString(),
+  generatedAt: '2026-12-27',
   stats: {
     modules: modules.length,
     lessons: flat.length,
