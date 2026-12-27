@@ -16,6 +16,7 @@ const recall = path.join(root, 'recallforge', 'study-app.html');
 if (fs.existsSync(recall)) fs.copyFileSync(recall, path.join(dist, 'recallforge-study-app.html'));
 const qr = path.join(root, 'public', 'wechat-qr.png');
 if (fs.existsSync(qr)) fs.copyFileSync(qr, path.join(dist, 'wechat-qr.png'));
+fs.writeFileSync(path.join(dist, '.nojekyll'), '');
 
 function walk(dir, base = '') {
   const out = [];
@@ -27,7 +28,7 @@ function walk(dir, base = '') {
   }
   return out;
 }
-const files = walk(dist).filter((f) => f !== 'sw.js' && !f.startsWith('sources/') && f !== 'recallforge-study-app.html' && f !== 'wechat-qr.png');
+const files = walk(dist).filter((f) => f !== 'sw.js' && f !== '.nojekyll' && !f.startsWith('sources/') && f !== 'recallforge-study-app.html' && f !== 'wechat-qr.png');
 // Cache.addAll rejects duplicate normalized URLs; `./` and `./index.html` are
 // the same request, so keep only the explicit index file.
 const assets = ['./index.html', ...files.filter((f) => f !== 'index.html').map((f) => `./${f}`)];
